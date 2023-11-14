@@ -1,4 +1,4 @@
-# DF-XEMA-P规格书
+# DF-LUMOS-W规格书
 
 文档版本：v1.0
 
@@ -10,20 +10,20 @@
 
 ## 简 介
 
-XEMA 北极鸥系列3D智能相机，适用于工业自动化领域，可在数字世界中快速、精准地重建出物体的三维形貌及位置信息，为工业自动化提供感知外部世界的『眼睛』，助力工业领域的产业升级。本文档主要介绍 DF - X EM A - P 详细的技术规格，便于用户进一步了解该款相机的各项指标。关于跨维其他相机的技术规格，请参见 https://gitee.com/open3dv/xema
+XEMA 北极鸥系列3D智能相机，适用于工业自动化领域，可在数字世界中快速、精准地重建出物体的三维形貌及位置信息，为工业自动化提供感知外部世界的『眼睛』，助力工业领域的产业升级。本文档主要介绍 DF - LUMOS - W 详细的技术规格，便于用户进一步了解该款相机的各项指标。关于跨维其他相机的技术规格，请参见 https://gitee.com/open3dv/xema
 该系列相机采用了自主研发的的主动结构光三维重建技术，拍摄速度快，成像精细，方案成熟稳定，目前已被应用于工件上下料、拆码垛、机器人视觉引导等高新工业自动化场景。
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/ac713aa1-5608-42d4-bdf1-a0388c8fa271)
+![image](https://github.com/Open3DV/Xema/assets/117330523/c766e564-40c1-4fca-9269-c778239313d5)
 
 ## 技术参数
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/3ea51517-2976-4a70-95f7-e56f6449fe58)
+![image](https://github.com/Open3DV/Xema/assets/117330523/23f8757e-7270-4bfc-9726-c1771812ca62)
 
 ## 测量性能
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/67b8add5-c146-46b2-99b4-7bd07014c634)
+![image](https://github.com/Open3DV/Xema/assets/117330523/1624b8a5-9ac2-4878-971c-558b5b6c27e5)
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/6a1abdb5-609d-48ed-8573-5710811629d8)
+![image](https://github.com/Open3DV/Xema/assets/117330523/03644b26-5319-40b7-a434-d97e3eb763c6)
 
 [1] 重复精度：指的是同一个位置，多次定位过去产生的误差，测试方法如下：
 
@@ -43,7 +43,7 @@ XEMA 北极鸥系列3D智能相机，适用于工业自动化领域，可在数�
 
 ## 软件规格
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/ca601409-ad9a-4482-8dbc-726449abc25f)
+![image](https://github.com/Open3DV/Xema/assets/117330523/3cb585cb-e57e-435c-82fe-03c78f425d9a)
 
 Github地址： https://github.com/open3dv/xema
 
@@ -67,7 +67,7 @@ MeshLab： https://www.meshlab.net
 
 电脑通过网络访问相机有两种连接方式，一种是通过路由器连接进行交互，一种是通过网线直接连接进行通信，如下图。
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/98cd6f3f-b773-4459-8f5b-3aa40701785c)
+![image](https://github.com/Open3DV/Xema/assets/117330523/150d7c74-cabe-4cd3-9d7d-c9a3df818d52)
 
 ### 2、安装软件
 
@@ -241,9 +241,9 @@ MeshLab： https://www.meshlab.net
 
 ## 结构图纸
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/2f716d67-b649-4a10-97c3-1fcd280ef7e7)
+![image](https://github.com/Open3DV/Xema/assets/117330523/9265ea23-b300-4a11-b9fa-a3fdf52cce29)
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/8378d65b-474d-4f5f-9eb9-f796da13afe3)
+![image](https://github.com/Open3DV/Xema/assets/117330523/9fe19622-1502-4517-9af8-7b8b0437588c)
 
 XEMA是由跨维（深圳）智能数字科技有限公司孵化的，面向3D视觉应用开发者的开源项目。基于结构光技术及点云重建算法，XEMA发布了多款3D相机产品，搭载具有GPU
 计算能力的计算单元，这使得运行3D点云识别算法和机械臂控制程序成为可能。该系列相机已被广泛应用于分拣、组装、3D检测等工业应用场景。我们的最终目标是借助深度学习的抽象表示能力，不断提升3D相机的性能与泛用性，降低3D视觉应用的硬件门槛，沟通数字世界与物理现实，让机器视觉和人工智能渗透到碳基世界的方方面面。
