@@ -67,7 +67,7 @@ MeshLab： https://www.meshlab.net
 
 电脑通过网络访问相机有两种连接方式，一种是通过路由器连接进行交互，一种是通过网线直接连接进行通信，如下图。
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/98cd6f3f-b773-4459-8f5b-3aa40701785c)
+![image](https://github.com/Open3DV/Xema/assets/117330523/1538d59b-52d9-4120-a44e-d040945a9049)
 
 ### 2、安装软件
 
