@@ -1,4 +1,5 @@
-# DF-XEMA-P规格书
+# DF-XEMA-S
+# DF-XEMA-SC规格书
 
 文档版本：v1.0
 
@@ -10,20 +11,20 @@
 
 ## 简 介
 
-XEMA 北极鸥系列3D智能相机，适用于工业自动化领域，可在数字世界中快速、精准地重建出物体的三维形貌及位置信息，为工业自动化提供感知外部世界的『眼睛』，助力工业领域的产业升级。本文档主要介绍 DF - X EM A - P 详细的技术规格，便于用户进一步了解该款相机的各项指标。关于跨维其他相机的技术规格，请参见 https://gitee.com/open3dv/xema
+XEMA 北极鸥系列3D智能相机，适用于工业自动化领域，可在数字世界中快速、精准地重建出物体的三维形貌及位置信息，为工业自动化提供感知外部世界的『眼睛』，助力工业领域的产业升级。本文档主要介绍  DF - X EM A - S / SC 详细的技术规格，便于用户进一步了解该款相机的各项指标。关于跨维其他相机的技术规格，请参见https://gitee.com/open3dv/xema
 该系列相机采用了自主研发的的主动结构光三维重建技术，拍摄速度快，成像精细，方案成熟稳定，目前已被应用于工件上下料、拆码垛、机器人视觉引导等高新工业自动化场景。
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/ac713aa1-5608-42d4-bdf1-a0388c8fa271)
+![image](https://github.com/Open3DV/Xema/assets/117330523/8bac3db3-b50e-4b23-ae0a-c29440bd8260)
 
 ## 技术参数
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/3ea51517-2976-4a70-95f7-e56f6449fe58)
+![image](https://github.com/Open3DV/Xema/assets/117330523/877b6254-ab42-419d-b483-a8b7a1ef1b88)
 
 ## 测量性能
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/67b8add5-c146-46b2-99b4-7bd07014c634)
+![image](https://github.com/Open3DV/Xema/assets/117330523/a2a2ff1f-8ac0-4d30-af4e-18e9da95c46e)
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/6a1abdb5-609d-48ed-8573-5710811629d8)
+![image](https://github.com/Open3DV/Xema/assets/117330523/2190c8a4-9596-46c3-b64f-a181ab10444f)
 
 [1] 重复精度：指的是同一个位置，多次定位过去产生的误差，测试方法如下：
 
@@ -241,9 +242,9 @@ MeshLab： https://www.meshlab.net
 
 ## 结构图纸
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/2f716d67-b649-4a10-97c3-1fcd280ef7e7)
+![image](https://github.com/Open3DV/Xema/assets/117330523/20b0adb7-e586-4bcc-b15f-3ad4910f2fb5)
 
-![image](https://github.com/Open3DV/Xema/assets/117330523/8378d65b-474d-4f5f-9eb9-f796da13afe3)
+![image](https://github.com/Open3DV/Xema/assets/117330523/c104b811-cf0b-4827-b377-e9e1bbe9337d)
 
 XEMA是由跨维（深圳）智能数字科技有限公司孵化的，面向3D视觉应用开发者的开源项目。基于结构光技术及点云重建算法，XEMA发布了多款3D相机产品，搭载具有GPU
 计算能力的计算单元，这使得运行3D点云识别算法和机械臂控制程序成为可能。该系列相机已被广泛应用于分拣、组装、3D检测等工业应用场景。我们的最终目标是借助深度学习的抽象表示能力，不断提升3D相机的性能与泛用性，降低3D视觉应用的硬件门槛，沟通数字世界与物理现实，让机器视觉和人工智能渗透到碳基世界的方方面面。
