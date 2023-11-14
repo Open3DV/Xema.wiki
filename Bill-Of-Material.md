@@ -229,7 +229,7 @@ td
 <!--StartFragment-->
 
 
-序号 | 物料编号 | 物料名称 | Name | 规格型号 | models | 单位 | 数量
+SN | Stock number | 物料名称 | Name | 规格型号 | models | 单位 | 数量
 -- | -- | -- | -- | -- | -- | -- | --
 1 | FC.BL.010001 | 光学玻璃片 | Optical glass | 圆形，直径40mm*厚度2mm | Round, diameter 40mm*thickness 2mm | pcs | 2
 2 | FC.LGP.0005 | 滤光片(镜头前）BP450(M30.5*0.5) | Light filter(front)BP450(M30.5*0.5) | BP450(M30.5*0.5) | BP450(M30.5*0.5) | pcs | 1
