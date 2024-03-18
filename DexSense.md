@@ -16,7 +16,7 @@ Lumos W 跨维智能激光振镜立体相机，采用激光振镜方案，视野
 
 ## 视野图（mm）
 
-![img_v3_025f_bdd25ed1-a838-4b93-ae0e-7aae9ad8c34g](https://github.com/Open3DV/Xema/assets/117330523/a5ea18e5-f4b7-47a1-942c-e305cb00f7d0)
+![img_v3_025t_933057ab-8945-4d27-bdc1-0287beaa8b3g](https://github.com/Open3DV/Xema/assets/117330523/35ef8fe0-ebd0-4c86-b219-993aebade4cf)
 
 ## 规格参数
 
