@@ -40,6 +40,7 @@ Lumos W 跨维智能激光振镜立体相机，采用激光振镜方案，视野
   | 接口类型 | 千兆以太网|千兆以太网|千兆以太网|千兆以太网|千兆以太网
   | 计算单元 | NVIDIA Jetson Nano|NVIDIA Jetson Nano|NVIDIA Jetson Nano|NVIDIA Jetson Nano|
   | 额定电压 | DC 24V 3.2A|DC 24V 3.2A|DC 24V 3.2A|DC 24V 3.2A|DC 24V,>=2A
+  || 工作温度 | -10~45°C | -10~45°C | -10~45°C | -10~45°C | -10~45°C 
   ||认证|CE/FCC/RoHS|CE/FCC/RoHS|CE/FCC/RoHS|CE/FCC/RoHS|
 
 ## 点云图
